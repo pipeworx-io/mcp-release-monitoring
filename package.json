@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-release-monitoring",
+  "version": "0.1.0",
+  "description": "release-monitoring: latest upstream version of a software project across ecosystems, from the Fedora Project's Anitya release-monitoring service. Keyless. Live calls only; nothing is stored here.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-release-monitoring": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "release-monitoring"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-release-monitoring.git"
+  },
+  "mcpName": "io.github.pipeworx-io/release-monitoring",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "release-monitoring",
+    "gatewaySlug": "release-monitoring",
+    "sourceHash": "v1-0454e3cb853d07ba1ec3da8458cc9b48c02a92e96a0864043eb7de57a72bebf6",
+    "sourceCommit": "fc08adf49a1235bc088cb8c413f49c23164f5b4e"
+  }
+}
